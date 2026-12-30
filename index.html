@@ -262,6 +262,8 @@ details.full{margin:14px 0}details.full summary{cursor:pointer;font-size:11px;le
 .card>h3:first-child{margin-top:0}
 .lead{max-width:330px}
 .exh{display:grid;grid-template-columns:22px 1fr;gap:4px 6px;align-items:baseline}.exh .sn{font-size:12px}.exh b{font-size:14.5px;line-height:1.35}.exb{grid-column:2;margin:4px 0 0;justify-self:start}
+.chl{text-align:center;font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--mute);margin:-4px 0 6px}
+@media(max-width:640px){.stbl td:first-child{white-space:normal;width:24%}.stbl th,.stbl td{padding:7px 5px}}
 @media(hover:none){.kbd{display:none}}
 </style>
 </head>
@@ -274,6 +276,7 @@ details.full{margin:14px 0}details.full summary{cursor:pointer;font-size:11px;le
 <div class="veil" id="veil"></div>
 <div class="menu" id="menu"></div>
 <div class="segw"><div class="seg" id="seg"></div></div>
+<div class="chl" id="chl"></div>
 <main id="main"></main>
 <footer>Personal study tool · Answers, examples and simulations are saved in this browser</footer>
 <script>
@@ -285,7 +288,14 @@ const TOPICS = {
 "wc": "A · NOWC & cash-to-cash",
 "scm": "A · What is SCM: origins & definitions",
 "persp": "A · Five perspectives on SCM",
-"evo": "A · Evolution & barriers of SCM"
+"evo": "A · Evolution & barriers of SCM",
+"cs": "B · Competitive strategy & five forces",
+"gen": "B · Generic strategies",
+"net": "B · Network & Gattorna",
+"perf": "B · Supply chain performance",
+"match": "B · Matching supply chain and product",
+"four": "B · The four strategies",
+"mix": "B · Mixing strategies & Triple-A"
 };
 
 const BANK = [
@@ -893,6 +903,776 @@ const BANK = [
 "Customers do not want collaboration"
 ],
 "A chain that keeps changing is hard to coordinate."
+],
+[
+"cs",
+"What is the key idea of chapter B?",
+"The supply chain strategy must serve the competitive strategy",
+[
+"The competitive strategy must follow the supply chain",
+"Every company should copy the best supply chain of its industry",
+"The supply chain is only an operational topic"
+],
+"There is no single best supply chain: it depends on the product, the process and the service level the customer values."
+],
+[
+"cs",
+"How is strategy defined in the notes?",
+"The search for a sustainable competitive advantage through a coherent pattern of decisions",
+[
+"A yearly budget of the company",
+"The list of products the company sells",
+"The organisation chart of the company"
+],
+"A coherent pattern of decisions that defines goals, the scope of competition (products and markets) and the value delivered to stakeholders."
+],
+[
+"cs",
+"Which three things does a strategy define?",
+"Goals, scope of competition, value delivered to stakeholders",
+[
+"Prices, costs, margins",
+"Suppliers, customers, competitors",
+"Plants, warehouses, transport"
+],
+"Goals + scope of competition (products and markets) + value delivered to stakeholders."
+],
+[
+"cs",
+"External analysis assesses…",
+"business attractiveness: how profitable the industry is",
+[
+"the strengths and weaknesses of the company",
+"the cost of each warehouse",
+"the skills of the employees"
+],
+"External = business attractiveness. Internal = competitive position."
+],
+[
+"cs",
+"Internal analysis assesses…",
+"competitive position: the strengths and weaknesses of the company in that business",
+[
+"how profitable the industry is",
+"the threat of new entrants",
+"macroeconomic trends"
+],
+"Internal = competitive position of the company in that business."
+],
+[
+"cs",
+"What does the SWOT check?",
+"That the strategy holds: internal strengths and weaknesses against external opportunities and threats",
+[
+"Only the costs of the company",
+"Only the competitors' prices",
+"The supply chain network structure"
+],
+"SWOT (slide 11): S and W are internal, O and T are external."
+],
+[
+"cs",
+"Which is NOT one of Porter's five forces?",
+"Government regulation",
+[
+"Potential entrants",
+"Substitute products",
+"Bargaining power of suppliers"
+],
+"The five forces: direct competitors, suppliers, customers, potential entrants, substitutes."
+],
+[
+"cs",
+"According to the five forces model, stronger forces mean…",
+"more competition and lower profitability",
+[
+"less competition and higher profitability",
+"higher prices for the company",
+"more attractive industry"
+],
+"The stronger the forces, the less attractive (profitable) the business."
+],
+[
+"cs",
+"\"Threat of entry\" refers to…",
+"potential entrants",
+[
+"substitute products",
+"direct competitors",
+"suppliers"
+],
+"Potential entrants = threat of entry; substitutes = threat of substitution."
+],
+[
+"gen",
+"What are the two dimensions of Porter's generic strategies matrix?",
+"Source of advantage (lower cost or uniqueness) and scope (whole market or one segment)",
+[
+"Price and quality",
+"Suppliers and customers",
+"Demand variability and process stability"
+],
+"Lower cost vs uniqueness × whole market vs one segment → cost leadership, differentiation, focus on cost, focus on differentiation."
+],
+[
+"gen",
+"Cost leadership means…",
+"the lowest cost in the whole market",
+[
+"the lowest price in one segment only",
+"a unique product",
+"the highest quality in the market"
+],
+"Through economies of scale and experience, low-cost resources and efficiency."
+],
+[
+"gen",
+"Which is NOT a source of cost leadership?",
+"A strong brand",
+[
+"Economies of scale",
+"Experience",
+"Low-cost resources"
+],
+"A strong brand is a source of differentiation."
+],
+[
+"gen",
+"What does cost leadership give the company?",
+"Higher margins and the ability to absorb pressure from suppliers and customers",
+[
+"Customer loyalty through a unique brand",
+"A monopoly by law",
+"No need for efficiency"
+],
+"Low costs = margin buffer against powerful suppliers and buyers."
+],
+[
+"gen",
+"Differentiation means…",
+"a product or service unique in quality, design, technology, brand or service level",
+[
+"the lowest cost in the market",
+"serving only one segment",
+"copying the market leader"
+],
+"Uniqueness the customer values."
+],
+[
+"gen",
+"What does differentiation build?",
+"Loyalty, entry barriers and bargaining power",
+[
+"Economies of scale",
+"Low-cost resources",
+"A larger number of suppliers"
+],
+"Unique products create loyal customers and barriers against entrants."
+],
+[
+"gen",
+"When does a focus strategy make sense?",
+"When the market can be segmented",
+[
+"When the market is homogeneous",
+"Only for commodity products",
+"Never for small companies"
+],
+"Focus = cost leadership or differentiation in one market segment."
+],
+[
+"gen",
+"\"Focus on differentiation\" means…",
+"being unique within one market segment",
+[
+"being the cheapest in the whole market",
+"being unique in the whole market",
+"being the cheapest in one segment"
+],
+"Narrow scope + uniqueness."
+],
+[
+"net",
+"Why do we need to look at the supply chain as a network?",
+"Today the company competes through its network, not alone",
+[
+"Because companies no longer have suppliers",
+"Because the five forces no longer apply",
+"Because networks are cheaper than single plants"
+],
+"Traditional strategy models look at the single company; today it competes through its network."
+],
+[
+"net",
+"Which is NOT one of the three structural decisions of the network?",
+"The price of the product",
+[
+"Vertical structure",
+"Horizontal structure",
+"Position of the focal company"
+],
+"Vertical structure, horizontal structure, position."
+],
+[
+"net",
+"The vertical structure of the network is…",
+"the number of tiers along the chain",
+[
+"the number of companies in each tier",
+"where the focal company sits",
+"the number of products"
+],
+"Vertical = how many tiers (2nd tier suppliers, 1st tier suppliers, focal company, 1st and 2nd tier customers)."
+],
+[
+"net",
+"The horizontal structure of the network is…",
+"the number of companies in each tier",
+[
+"the number of tiers along the chain",
+"the length of the lead time",
+"the position of the focal company"
+],
+"Horizontal = how wide each tier is."
+],
+[
+"net",
+"The \"position\" structural decision is about…",
+"where the focal company sits in the chain",
+[
+"how many suppliers it has",
+"its market share",
+"its price level"
+],
+"Close to the source, close to the customer, or in the middle."
+],
+[
+"net",
+"What is Gattorna's (2009) key idea?",
+"Different customers buy in different ways, so a company may need several supply chains",
+[
+"One supply chain fits all customers",
+"Customers should adapt to the supply chain",
+"Only the cheapest supply chain survives"
+],
+"Each supply chain is aligned with a customer behaviour."
+],
+[
+"net",
+"What does \"dynamic alignment\" (Gattorna) mean?",
+"Aligning each supply chain with a customer buying behaviour, and adapting as it changes",
+[
+"Aligning prices with competitors",
+"Aligning suppliers on the same contract",
+"Aligning all plants on the same technology"
+],
+"Supply chains follow customer behaviours, not the other way around."
+],
+[
+"perf",
+"Service level measures…",
+"effectiveness: the value given to the customer",
+[
+"efficiency: the cost of the supply chain",
+"the profit of the company",
+"the number of suppliers"
+],
+"Service level = effectiveness; total cost = efficiency."
+],
+[
+"perf",
+"Total cost measures…",
+"efficiency: the cost of providing the service",
+[
+"effectiveness: the value given to the customer",
+"customer satisfaction",
+"market share"
+],
+"Plants and warehouses, inventory, transport, handling, labour, plus purchasing, planning, IT, customer care."
+],
+[
+"perf",
+"Which is NOT a dimension of service level in the notes?",
+"Market share",
+[
+"Time (speed and dependability)",
+"Availability",
+"Flexibility"
+],
+"Dimensions: time, availability, quality, flexibility, innovation, sustainability."
+],
+[
+"perf",
+"Why do the notes compare Alcatel and Barilla?",
+"Each company weighs the service dimensions differently",
+[
+"They have the same supply chain",
+"They are both lean",
+"They are competitors"
+],
+"Service level is multidimensional: the weights depend on the business."
+],
+[
+"perf",
+"Which cost is NOT part of the supply chain total cost?",
+"Advertising campaigns",
+[
+"Inventory",
+"Transport",
+"Purchasing and planning functions"
+],
+"Total cost = physical costs (plants, warehouses, inventory, transport, handling, labour) + functions (purchasing, planning, IT, customer care)."
+],
+[
+"perf",
+"When a product is out of stock, what do most consumers do?",
+"They switch brand or store",
+[
+"They wait for the product",
+"They buy a substitute product",
+"They complain to the producer"
+],
+"Slide 20: in most categories the biggest share switches brand or store, so a stock-out is lost revenue for producer and retailer."
+],
+[
+"perf",
+"Who loses with a stock-out?",
+"Both the producer and the retailer",
+[
+"Only the producer",
+"Only the retailer",
+"Nobody: consumers wait"
+],
+"Switching brand hurts the producer; switching store hurts the retailer."
+],
+[
+"perf",
+"In the service level vs cost chart, where is the optimum?",
+"Where the gap between revenue and costs is largest",
+[
+"At the maximum service level",
+"At the minimum cost",
+"Where revenue equals costs"
+],
+"Revenue grows less and less, costs grow more and more: past the optimum, extra service costs more than it earns."
+],
+[
+"perf",
+"\"Cost fixed first, then maximise service\" is the…",
+"budgeting approach",
+[
+"marketing approach",
+"analytical approach",
+"lean approach"
+],
+"Budgeting: cost first. Marketing: service first, then min cost. Analytical: joint optimisation with stock-out costs."
+],
+[
+"perf",
+"The analytical approach to the trade-off…",
+"optimises service and cost jointly, using stock-out costs",
+[
+"fixes the cost first",
+"fixes the service first",
+"ignores costs"
+],
+"Analytical = joint optimisation."
+],
+[
+"perf",
+"How can a company shift the service-cost trade-off?",
+"With managerial and technological innovation: more service at the same cost",
+[
+"By raising prices",
+"By cutting the service level",
+"By adding suppliers"
+],
+"Shifting the curve gives more service at the same cost (or the same service at lower cost), so margins grow."
+],
+[
+"match",
+"Which product has predictable demand, long life cycle and low margin?",
+"Functional",
+[
+"Innovative",
+"Agile",
+"Responsive"
+],
+"Fisher (1997): functional products → efficient supply chain."
+],
+[
+"match",
+"Which supply chain suits a functional product?",
+"Efficient: lowest cost, high utilisation, low stock",
+[
+"Responsive: buffer capacity and stock",
+"Agile only",
+"No supply chain needed"
+],
+"Functional → efficient."
+],
+[
+"match",
+"Which supply chain suits an innovative product?",
+"Responsive: buffer capacity and stock, short lead times",
+[
+"Efficient: lowest cost, high utilisation",
+"Lean with centralised stock",
+"Risk hedging only"
+],
+"Innovative → responsive."
+],
+[
+"match",
+"Typical life cycle of an innovative product (Fisher)?",
+"3–12 months",
+[
+"More than 2 years",
+"5–10 years",
+"1 week"
+],
+"Functional > 2 years; innovative 3–12 months."
+],
+[
+"match",
+"Typical forecast error of an innovative product (Fisher)?",
+"40–100%",
+[
+"About 10%",
+"1–2%",
+"0%"
+],
+"Functional about 10%; innovative 40–100%."
+],
+[
+"match",
+"Typical contribution margin of a functional product?",
+"5–20%",
+[
+"20–60%",
+"60–90%",
+"Negative"
+],
+"Functional 5–20%; innovative 20–60%."
+],
+[
+"match",
+"Which describes a stable process (Lee, 2002)?",
+"Mature technology, wide and reliable supply base, medium-long term contracts",
+[
+"Evolving technology, narrow supply base",
+"Continuous fine-tuning and spot contracts",
+"Frequent specification changes"
+],
+"Stable: mature technology, wide supply base, automation, medium-long contracts."
+],
+[
+"match",
+"Which describes an unstable process?",
+"Evolving technology, narrow supply base, spot contracts",
+[
+"Mature technology and automation",
+"Wide and reliable supply base",
+"Long term contracts"
+],
+"Unstable process = supply uncertainty."
+],
+[
+"match",
+"Lee (2002) adds which dimension to Fisher?",
+"The stability of the supply process",
+[
+"The price of the product",
+"The number of customers",
+"The location of plants"
+],
+"Fisher looks at demand (product); Lee adds supply (process) → 2×2 matrix."
+],
+[
+"four",
+"Functional product + stable process →",
+"Lean",
+[
+"Responsive",
+"Risk hedging",
+"Agile"
+],
+"Low demand variability + stable supply = lean (e.g. food, basic clothing)."
+],
+[
+"four",
+"Innovative product + stable process →",
+"Responsive",
+[
+"Lean",
+"Risk hedging",
+"Agile"
+],
+"High demand variability + stable supply = responsive."
+],
+[
+"four",
+"Functional product + unstable process →",
+"Risk hedging",
+[
+"Lean",
+"Responsive",
+"Agile"
+],
+"Low demand variability + unstable supply = risk hedging."
+],
+[
+"four",
+"Innovative product + unstable process →",
+"Agile",
+[
+"Lean",
+"Responsive",
+"Risk hedging"
+],
+"High demand variability + unstable supply = agile (e.g. computers, semiconductors)."
+],
+[
+"four",
+"Which case illustrates the lean strategy?",
+"Sears–Whirlpool",
+[
+"Nokia after the Philips fire",
+"National Bicycle",
+"Microsoft Xbox"
+],
+"One central warehouse, full loads, cross-docking, appliance installed at home in 4 days."
+],
+[
+"four",
+"What did Nokia do after the Philips fire (2000)?",
+"Switched to back-up suppliers in 5 days",
+[
+"Waited 3 months for Philips",
+"Built its own chip plant",
+"Stopped production"
+],
+"Risk hedging. Ericsson took 3 months and lost 3–4% market share."
+],
+[
+"four",
+"What did the Philips fire cost Ericsson?",
+"3 months and 3–4% market share",
+[
+"Nothing, it had back-up suppliers",
+"5 days of production",
+"Its whole phone business the same week"
+],
+"Ericsson had no risk hedging."
+],
+[
+"four",
+"Which levers does risk hedging use?",
+"Back-up suppliers, shared stocks and real-time information",
+[
+"Centralised stock and full loads",
+"Build-to-order and mass customisation",
+"Only the cheapest supplier"
+],
+"Risk hedging protects supply."
+],
+[
+"four",
+"National Bicycle is an example of…",
+"responsive: 2 million combinations, delivered in two weeks with 99% accuracy",
+[
+"lean: one central warehouse",
+"risk hedging: back-up suppliers",
+"agile: production close to markets"
+],
+"Build-to-order and mass customisation."
+],
+[
+"four",
+"Why is the Microsoft Xbox an agile case?",
+"Flextronics produced close to the markets (Mexico, Hungary) to launch before Christmas, then moved to Asia",
+[
+"It had one central warehouse",
+"It used back-up suppliers only",
+"It produced only to order"
+],
+"Agile = responsive downstream + risk hedging upstream."
+],
+[
+"four",
+"Agile is the combination of…",
+"responsive downstream and risk hedging upstream",
+[
+"lean upstream and lean downstream",
+"lean downstream and responsive upstream",
+"risk hedging downstream only"
+],
+"Agile handles both demand and supply uncertainty."
+],
+[
+"four",
+"In the Ferrero sample exam question, which strategy fits Nutella spread?",
+"Lean",
+[
+"Agile",
+"Responsive",
+"Risk hedging"
+],
+"Since 1964, 57.9% share, stable demand, mature process."
+],
+[
+"four",
+"In the Ferrero case, which strategy fits the hazelnut supply?",
+"Risk hedging (upstream)",
+[
+"Lean",
+"Responsive",
+"Agile downstream"
+],
+"Seasonal, volatile prices → Ferrero owns farms."
+],
+[
+"four",
+"In the Ferrero case, which strategy fits Nutella Biscuits?",
+"Agile",
+[
+"Lean",
+"Risk hedging",
+"Efficient"
+],
+"New segment, no previous biscuit experience: uncertain demand and process."
+],
+[
+"mix",
+"A parallel mix means…",
+"different supply chains for different products of the same company",
+[
+"lean upstream and responsive downstream",
+"one supply chain for all products",
+"outsourcing all production"
+],
+"Fashion: basic items offshored, fashion items nearshored, luxury made in Italy and France."
+],
+[
+"mix",
+"A series mix means…",
+"lean or risk hedging upstream, responsive or agile downstream",
+[
+"different supply chains for different products",
+"the same strategy all along the chain",
+"only responsive strategies"
+],
+"The two parts are separated by a decoupling point."
+],
+[
+"mix",
+"What separates the two parts of a series mix?",
+"The decoupling point",
+[
+"The distribution centre",
+"The focal company",
+"The 1st tier supplier"
+],
+"Upstream forecast driven, downstream market driven."
+],
+[
+"mix",
+"Upstream of the decoupling point the chain is…",
+"forecast driven (lean / risk hedging)",
+[
+"market driven (responsive / agile)",
+"order driven",
+"customer specific"
+],
+"Downstream is market driven."
+],
+[
+"mix",
+"Which is NOT a series mix example in the notes?",
+"Sears–Whirlpool",
+[
+"Starbucks",
+"Dell",
+"Paint tinted at the point of sale"
+],
+"Starbucks: base mix customised at the counter; Dell: base components, assemble-to-order; paint: base colours tinted at sale."
+],
+[
+"mix",
+"Who proposed the Triple-A supply chain?",
+"Lee (2004)",
+[
+"Fisher (1997)",
+"Gattorna (2009)",
+"Simchi-Levi and Timmermans (2021)"
+],
+"Agility, adaptability, alignment."
+],
+[
+"mix",
+"Agility (Triple-A) means…",
+"responding to short-term changes and disruptions",
+[
+"adjusting the network to structural shifts",
+"aligning the interests of all partners",
+"having the lowest cost"
+],
+"Enablers: information flow, collaborative partnerships, postponement, buffer stock, dependable logistics."
+],
+[
+"mix",
+"Adaptability (Triple-A) means…",
+"adjusting the network to structural shifts",
+[
+"responding to short-term disruptions",
+"aligning partners' interests",
+"reducing inventory"
+],
+"Enablers: monitor markets and economies, new suppliers and logistics, flexible product designs, life-cycle awareness."
+],
+[
+"mix",
+"Alignment (Triple-A) means…",
+"aligning the interests of all partners",
+[
+"responding to short-term changes",
+"adjusting to structural shifts",
+"producing close to the market"
+],
+"Enablers: exchange information and knowledge, clear roles and responsibilities, fair sharing of risks, costs and gains."
+],
+[
+"mix",
+"Postponement is an enabler of…",
+"agility",
+[
+"adaptability",
+"alignment",
+"lean"
+],
+"Agility: information flow, partnerships, postponement, buffer stock, dependable logistics."
+],
+[
+"mix",
+"Fair sharing of risks, costs and gains is an enabler of…",
+"alignment",
+[
+"agility",
+"adaptability",
+"risk hedging"
+],
+"Alignment = aligned incentives."
+],
+[
+"mix",
+"A segmented supply chain is…",
+"one supply chain for each customer segment, designed on its needs",
+[
+"one supply chain for each product",
+"one supply chain for each plant",
+"one supply chain for the whole company"
+],
+"Simchi-Levi and Timmermans (2021)."
 ]
 ];
 
@@ -1097,6 +1877,194 @@ const OPEN = [
 "Philosophy: supply chain impacts in decisions :: philosoph, impact, orientation",
 "Governance: boundaries of the firm :: governance, boundar, make or buy",
 "Function: functional area, overlap :: function, overlap, silo"
+]
+},
+{
+"t": "cs",
+"k": "def",
+"q": "Strategy",
+"a": "the search for a sustainable competitive advantage: a coherent pattern of decisions that defines goals, the scope of competition (products and markets) and the value delivered to stakeholders",
+"i": [
+"Sustainable competitive advantage :: competitive advantage, sustainable",
+"Coherent pattern of decisions :: pattern, decision",
+"Goals :: goal, objective",
+"Scope of competition :: scope, products and markets, market",
+"Value to stakeholders :: stakeholder, value"
+]
+},
+{
+"t": "gen",
+"k": "def",
+"q": "Cost leadership",
+"a": "the lowest cost in the whole market, through economies of scale and experience, low-cost resources and efficiency; higher margins, absorbs pressure from suppliers and customers",
+"i": [
+"Lowest cost in the whole market :: lowest cost, whole market",
+"Economies of scale and experience :: scale, experience",
+"Higher margins / absorbs pressure :: margin, pressure, absorb"
+]
+},
+{
+"t": "gen",
+"k": "def",
+"q": "Differentiation",
+"a": "a product or service unique in quality, design, technology, brand or service level; builds loyalty, entry barriers and bargaining power",
+"i": [
+"Unique product or service :: unique",
+"Quality, design, technology, brand, service :: quality, design, technolog, brand",
+"Loyalty, entry barriers, bargaining power :: loyal, barrier, bargaining"
+]
+},
+{
+"t": "gen",
+"k": "def",
+"q": "Focus strategy",
+"a": "cost leadership or differentiation in one market segment, when the market can be segmented",
+"i": [
+"Cost leadership or differentiation :: cost, differentiat",
+"In one segment :: segment, niche"
+]
+},
+{
+"t": "net",
+"k": "def",
+"q": "Network structure (three decisions)",
+"a": "vertical structure (number of tiers along the chain), horizontal structure (number of companies in each tier), position of the focal company",
+"i": [
+"Vertical: number of tiers :: vertical, tier",
+"Horizontal: companies per tier :: horizontal, each tier, per tier",
+"Position of the focal company :: position, focal"
+]
+},
+{
+"t": "net",
+"k": "def",
+"q": "Dynamic alignment (Gattorna, 2009)",
+"a": "different customers buy in different ways, so a company may need several supply chains, each aligned with a customer behaviour",
+"i": [
+"Customers buy in different ways :: different way, behaviour, behavior, customer",
+"Several supply chains :: several, multiple, more than one",
+"Aligned with each behaviour :: align"
+]
+},
+{
+"t": "perf",
+"k": "def",
+"q": "Service level",
+"a": "effectiveness: the value given to the customer; multidimensional (time, availability, quality, flexibility, innovation, sustainability)",
+"i": [
+"Effectiveness :: effective",
+"Value to the customer :: value, customer",
+"Multidimensional: time, availability, quality, flexibility… :: time, availability, quality, flexib, innovation, sustainab"
+]
+},
+{
+"t": "perf",
+"k": "def",
+"q": "Total cost",
+"a": "efficiency: the cost of providing the service (plants and warehouses, inventory, transport, handling, labour, plus purchasing, planning, IT, customer care)",
+"i": [
+"Efficiency :: efficien",
+"Cost of providing the service :: cost",
+"Physical costs: warehouses, inventory, transport :: warehouse, inventor, transport, handling",
+"Functions: purchasing, planning, IT :: purchasing, planning, it, customer care"
+]
+},
+{
+"t": "match",
+"k": "def",
+"q": "Functional vs innovative product (Fisher)",
+"a": "functional: predictable demand, long life cycle, low margin, few variants → efficient supply chain. Innovative: unpredictable demand, short life cycle, high margin, many variants → responsive supply chain",
+"i": [
+"Functional: predictable, long life, low margin :: predictable, long, low margin",
+"→ efficient :: efficient",
+"Innovative: unpredictable, short life, high margin :: unpredictable, short, high margin",
+"→ responsive :: responsive"
+]
+},
+{
+"t": "match",
+"k": "def",
+"q": "Stable vs unstable process (Lee, 2002)",
+"a": "stable: mature technology, wide and reliable supply base, automation, medium-long term contracts. Unstable: evolving technology, narrow supply base, continuous fine-tuning, spot contracts",
+"i": [
+"Stable: mature technology, wide supply base :: mature, wide, reliable",
+"Long term contracts :: long term, medium",
+"Unstable: evolving technology, narrow base :: evolving, narrow",
+"Spot contracts, fine-tuning :: spot, fine tuning"
+]
+},
+{
+"t": "mix",
+"k": "def",
+"q": "Decoupling point",
+"a": "the point that separates the forecast-driven upstream part of the chain (lean / risk hedging) from the market-driven downstream part (responsive / agile)",
+"i": [
+"Separates upstream and downstream :: separat, upstream, downstream",
+"Upstream forecast driven :: forecast",
+"Downstream market driven :: market driven, order"
+]
+},
+{
+"t": "mix",
+"k": "def",
+"q": "Segmented supply chain",
+"a": "one supply chain for each customer segment, designed on its needs (Simchi-Levi and Timmermans, 2021)",
+"i": [
+"One supply chain per customer segment :: segment",
+"Designed on its needs :: need, design"
+]
+},
+{
+"t": "cs",
+"k": "long",
+"q": "List Porter's five forces and how they affect profitability.",
+"a": "<ul><li><b>Direct competitors</b> (rivalry)</li><li><b>Suppliers</b> (bargaining power)</li><li><b>Customers</b> (bargaining power)</li><li><b>Potential entrants</b> (threat of entry)</li><li><b>Substitutes</b> (threat of substitution)</li></ul><p>The stronger the forces, the higher the competition and the <b>lower the profitability</b>.</p>",
+"i": [
+"Competitors / rivalry :: competitor, rivalry",
+"Suppliers :: supplier",
+"Customers / buyers :: customer, buyer",
+"Potential entrants :: entrant, entry",
+"Substitutes :: substitut",
+"Stronger forces → lower profitability :: lower profit, less profit, profitab"
+]
+},
+{
+"t": "perf",
+"k": "long",
+"q": "Describe the trade-off between service level and total cost, and the three approaches to it.",
+"a": "<ul><li>Revenue grows with service but less and less; costs grow more and more. The <b>optimum</b> is where the gap is largest.</li><li><b>Budgeting</b>: cost fixed first, then maximise service.</li><li><b>Marketing</b>: service fixed first, then minimise cost.</li><li><b>Analytical</b>: joint optimisation, with stock-out costs.</li><li><b>Shifting the trade-off</b>: managerial and technological innovation give more service at the same cost, so margins grow.</li></ul>",
+"i": [
+"Optimum where the gap is largest :: optimum, gap",
+"Budgeting: cost first :: budget",
+"Marketing: service first :: marketing",
+"Analytical: joint optimisation :: analytical, joint",
+"Shift the trade-off with innovation :: shift, innovation"
+]
+},
+{
+"t": "four",
+"k": "long",
+"q": "Describe the four supply chain strategies of Lee (2002) with one case each.",
+"a": "<ul><li><b>Lean</b> (functional, stable): Sears–Whirlpool, one central warehouse, full loads, installed in 4 days.</li><li><b>Risk hedging</b> (functional, unstable): Nokia vs Ericsson after the Philips fire.</li><li><b>Responsive</b> (innovative, stable): National Bicycle, 2 million combinations in two weeks.</li><li><b>Agile</b> (innovative, unstable): Microsoft Xbox with Flextronics in Mexico and Hungary.</li></ul>",
+"i": [
+"Lean: Sears–Whirlpool :: lean, sears, whirlpool",
+"Risk hedging: Nokia / Ericsson :: risk hedging, nokia, ericsson, philips",
+"Responsive: National Bicycle :: responsive, bicycle",
+"Agile: Xbox :: agile, xbox, flextronics"
+]
+},
+{
+"t": "mix",
+"k": "long",
+"q": "Describe the Triple-A supply chain (Lee, 2004) and its enablers.",
+"a": "<ul><li><b>Agility</b>: respond to short-term changes and disruptions. Information flow, collaborative partnerships, postponement, buffer stock, dependable logistics.</li><li><b>Adaptability</b>: adjust the network to structural shifts. Monitor markets and economies, new suppliers and logistics, flexible product designs, life-cycle awareness.</li><li><b>Alignment</b>: align the interests of all partners. Exchange information and knowledge, clear roles and responsibilities, fair sharing of risks, costs and gains.</li></ul>",
+"i": [
+"Agility: short-term changes :: agil, short term, disruption",
+"Agility enablers: postponement, buffer stock :: postponement, buffer",
+"Adaptability: structural shifts :: adaptab, structural",
+"Adaptability enablers: flexible designs, new suppliers :: flexible product, new supplier, monitor",
+"Alignment: interests of partners :: alignment, interest",
+"Alignment enablers: fair sharing, clear roles :: fair shar, roles, risks, gains"
 ]
 }
 ];
@@ -1350,6 +2318,163 @@ const EQ = [
 "A company that has reached stage 4 (networks)",
 "One of the barriers in a real supply chain"
 ]
+},
+{
+"id": "b1",
+"n": "Competitive strategy",
+"t": "cs",
+"q": "What is a competitive strategy? Describe the internal and external analysis, Porter's five forces and Porter's generic strategies, and explain the link with the supply chain strategy.",
+"steps": [
+"Strategy: search for a sustainable competitive advantage :: competitive advantage, sustainable",
+"Coherent pattern of decisions: goals, scope, value to stakeholders :: pattern, scope, stakeholder",
+"External analysis: business attractiveness, industry profitability :: external, attractive",
+"Internal analysis: competitive position, strengths and weaknesses :: internal, competitive position, strength, weakness",
+"SWOT checks that the strategy holds :: swot, opportunit, threat",
+"Five forces: direct competitors, rivalry :: competitor, rivalry",
+"Bargaining power of suppliers and customers :: bargaining, supplier, customer, buyer",
+"Threat of potential entrants :: entrant, threat of entry, new entr",
+"Threat of substitutes :: substitut",
+"Stronger forces → more competition, lower profitability :: lower profit, less profit, profitab",
+"Generic strategies: lower cost vs uniqueness × whole market vs segment :: generic, uniqueness, whole market",
+"Cost leadership: lowest cost, scale, experience, efficiency :: cost leader, lowest cost, economies of scale, experience",
+"CL gives margins and absorbs supplier/customer pressure :: margin, absorb, pressure",
+"Differentiation: unique quality, design, technology, brand, service :: differentiat, unique",
+"Differentiation builds loyalty, entry barriers, bargaining power :: loyal, barrier",
+"Focus: CL or differentiation in one segment :: focus, segment, niche",
+"SC strategy must serve the competitive strategy :: serve, support, aligned with the competitive, consistent",
+"No single best supply chain: depends on product, process, service :: no single, no one best, one size, depends on the product"
+],
+"schema": "<div class=\"srow\"><div class=\"sbox\"><b>Strategy</b>sustainable competitive advantage<div class=\"ssub\"><span>goals</span><span>scope: products &amp; markets</span><span>value to stakeholders</span></div></div><div class=\"sarr\">→</div><div class=\"sbox br\"><b>Analysis</b><div class=\"ssub\"><span>external: attractiveness (5 forces)</span><span>internal: competitive position</span><span>SWOT</span></div></div><div class=\"sarr\">→</div><div class=\"sbox br\"><b>Generic strategy</b><div class=\"ssub\"><span>cost leadership</span><span>differentiation</span><span>focus (cost / diff.)</span></div></div><div class=\"sarr\">→</div><div class=\"sbox dk\"><b>Supply chain</b>must serve the competitive strategy</div></div><table class=\"stbl\"><tr><th></th><th>Lower cost</th><th>Uniqueness</th></tr><tr><td>Whole market</td><td>Cost leadership<br><span class=\"small\">scale, experience, low-cost resources, efficiency → margins, absorbs pressure</span></td><td>Differentiation<br><span class=\"small\">quality, design, technology, brand, service → loyalty, barriers, power</span></td></tr><tr><td>One segment</td><td>Focus on cost</td><td>Focus on differentiation</td></tr></table>",
+"a": "<div class=\"ah\"><i>1</i>Strategy</div><p>The search for a <b>sustainable competitive advantage</b>: a coherent pattern of decisions that defines <b>goals</b>, the <b>scope of competition</b> (products and markets) and the <b>value</b> delivered to stakeholders.</p><div class=\"ah\"><i>2</i>Internal and external analysis</div><p><b>external</b> = business <b>attractiveness</b> (how profitable the industry is); <b>internal</b> = <b>competitive position</b> (strengths and weaknesses of the company in that business). The <b>SWOT</b> checks that the strategy holds.</p><div class=\"ah\"><i>3</i>Five forces <small>Porter</small></div><p>Direct <b>competitors</b>, bargaining power of <b>suppliers</b> and of <b>customers</b>, threat of <b>potential entrants</b>, threat of <b>substitutes</b>. The stronger the forces, the higher the competition and the <b>lower the profitability</b>.</p><div class=\"ah\"><i>4</i>Generic strategies <small>Porter</small></div><p>Source of advantage (lower cost or uniqueness) × scope (whole market or one segment).</p><ul><li><b>Cost leadership</b>: the lowest cost in the whole market, through economies of scale and experience, low-cost resources and efficiency. Higher margins; absorbs pressure from suppliers and customers.</li><li><b>Differentiation</b>: unique in quality, design, technology, brand or service level. Builds loyalty, entry barriers and bargaining power.</li><li><b>Focus</b>: cost leadership or differentiation in one segment, when the market can be segmented.</li></ul><div class=\"ah\"><i>5</i>Link with the supply chain</div><p>The supply chain strategy must <b>serve</b> the competitive strategy. There is <b>no single best supply chain</b>: it depends on the product, the process and the service level the customer values.</p>",
+"ex": [
+"A company winning on cost leadership, and what its supply chain looks like",
+"A differentiated company, and the service level its supply chain must give",
+"A focus strategy on one segment",
+"An industry where one of the five forces is very strong"
+]
+},
+{
+"id": "b2",
+"n": "Network structure & Gattorna",
+"t": "net",
+"q": "Why should the supply chain be seen as a network? Describe the three structural decisions of the network and Gattorna's dynamic alignment.",
+"steps": [
+"Traditional models look at the single company :: single company, one company, individual compan",
+"Today the company competes through its network :: network",
+"Tiers: suppliers and customers of 1st and 2nd tier, focal company :: tier, focal",
+"Vertical structure: number of tiers along the chain :: vertical",
+"Horizontal structure: number of companies in each tier :: horizontal, each tier, per tier",
+"Position: where the focal company sits :: position, where the focal",
+"Gattorna (2009) :: gattorna, 2009",
+"Different customers buy in different ways :: different way, buying behaviour, buying behavior, behaviour, behavior",
+"One company may need several supply chains :: several supply chain, multiple supply chain, more than one supply chain",
+"Each aligned with a customer behaviour: dynamic alignment :: dynamic alignment, aligned with",
+"Link: from strategy of the firm to strategy of the network :: competes through, compete as, chain versus chain, network compet"
+],
+"schema": "<div class=\"srow\"><div class=\"sbox\"><b>2nd tier suppliers</b></div><div class=\"sarr\">→</div><div class=\"sbox\"><b>1st tier suppliers</b></div><div class=\"sarr\">→</div><div class=\"sbox dk\"><b>Focal company</b></div><div class=\"sarr\">→</div><div class=\"sbox\"><b>1st tier customers</b></div><div class=\"sarr\">→</div><div class=\"sbox\"><b>2nd tier customers</b></div></div><table class=\"stbl\"><tr><th>Decision</th><th>Question</th></tr><tr><td>Vertical structure</td><td>how many tiers along the chain?</td></tr><tr><td>Horizontal structure</td><td>how many companies in each tier?</td></tr><tr><td>Position</td><td>where does the focal company sit?</td></tr></table><p class=\"snote\">Gattorna (2009): different customers buy in different ways → several supply chains, each aligned with a customer behaviour (dynamic alignment).</p>",
+"a": "<div class=\"ah\"><i>1</i>From the company to the network</div><p>Traditional strategy models look at the <b>single company</b>. Today the company competes through its <b>network</b> of suppliers and customers.</p><div class=\"ah\"><i>2</i>Three structural decisions</div><p>Around the <b>focal company</b> (1st and 2nd tier suppliers and customers):</p><ul><li><b>Vertical structure</b>: the number of <b>tiers</b> along the chain.</li><li><b>Horizontal structure</b>: the number of <b>companies in each tier</b>.</li><li><b>Position</b>: <b>where the focal company sits</b> in the chain.</li></ul><div class=\"ah\"><i>3</i>Gattorna (2009)</div><p>Different customers <b>buy in different ways</b>, so one company may need <b>several supply chains</b>, each aligned with a customer behaviour: <b>dynamic alignment</b>. The supply chain follows the customer, not the other way around.</p>",
+"ex": [
+"The tiers of a supply chain you know, from 2nd tier suppliers to 2nd tier customers",
+"A company that changed its position in the chain",
+"Two customer groups of the same company that buy in different ways"
+]
+},
+{
+"id": "b3",
+"n": "Supply chain performance",
+"t": "perf",
+"q": "How is supply chain performance measured? Explain service level and total cost, the effects of poor service and the trade-off between them.",
+"steps": [
+"Service level = effectiveness, value to the customer :: effectiveness, service level",
+"Multidimensional: time (speed, dependability) :: multidimension, speed, dependab",
+"Availability, quality, flexibility :: availab, quality, flexib",
+"Innovation, sustainability :: innovation, sustainab",
+"Each company weighs them differently (Alcatel vs Barilla) :: alcatel, barilla, weigh, different weight",
+"Total cost = efficiency :: efficien, total cost",
+"Plants, warehouses, inventory, transport, handling, labour :: warehouse, inventor, transport, handling, labour, labor",
+"Functions: purchasing, planning, IT, customer care :: purchasing, planning, customer care",
+"Poor service: consumers switch brand or store :: switch, other brand, other store",
+"Stock-out = lost revenue for producer and retailer :: stock out, stockout, lost revenue, lost sale",
+"Trade-off: revenue grows less and less, costs more and more :: trade off, tradeoff",
+"Optimum service level where the gap is largest :: optimum, optimal",
+"Budgeting: cost fixed first, then max service :: budget",
+"Marketing: service fixed first, then min cost :: marketing",
+"Analytical: joint optimisation with stock-out costs :: analytical, joint",
+"Shift the trade-off with managerial and technological innovation :: shift, innovation, move the curve"
+],
+"schema": "<div class=\"srow\"><div class=\"sbox br\"><b>Service level</b>effectiveness · value to the customer<div class=\"ssub\"><span>time: speed, dependability</span><span>availability · quality</span><span>flexibility · innovation · sustainability</span><span>Alcatel vs Barilla: different weights</span></div></div><div class=\"sarr\">⇄</div><div class=\"sbox br\"><b>Total cost</b>efficiency · cost of the service<div class=\"ssub\"><span>plants, warehouses, inventory</span><span>transport, handling, labour</span><span>purchasing, planning, IT, customer care</span></div></div></div><table class=\"stbl\"><tr><th>Approach</th><th>Logic</th></tr><tr><td>Budgeting</td><td>cost fixed first, then max service</td></tr><tr><td>Marketing</td><td>service fixed first, then min cost</td></tr><tr><td>Analytical</td><td>joint optimisation, stock-out costs</td></tr></table><p class=\"snote\">Poor service → consumers switch brand or store (lost revenue for producer and retailer) · optimum where revenue − cost is largest · innovation shifts the trade-off.</p>",
+"a": "<div class=\"ah\"><i>1</i>Service level</div><p><b>effectiveness</b>, the value given to the customer. <b>Multidimensional</b>: time (speed, dependability), availability, quality, flexibility, innovation, sustainability. Each company weighs them differently (<b>Alcatel vs Barilla</b>).</p><div class=\"ah\"><i>2</i>Total cost</div><p><b>efficiency</b>, the cost of providing that service. Plants and warehouses, inventory, transport, handling, labour, plus functions such as purchasing, planning, IT and customer care.</p><div class=\"ah\"><i>3</i>Effects of poor service</div><p>When the product is out of stock, in most categories the biggest share of consumers <b>switches brand or store</b> (e.g. butter 55% and canned vegetables 61% another brand). A stock-out is <b>lost revenue</b> for both the producer and the retailer.</p><div class=\"ah\"><i>4</i>The trade-off</div><p>Revenue grows with service but less and less; costs grow more and more. The <b>optimum</b> is where the gap is largest.</p><ul><li><b>Budgeting</b>: cost fixed first, then maximise service.</li><li><b>Marketing</b>: service fixed first, then minimise cost.</li><li><b>Analytical</b>: joint optimisation, using stock-out costs.</li></ul><div class=\"ah\"><i>5</i>Shifting the trade-off</div><p>Managerial and technological <b>innovation</b> gives more service at the same cost (or the same service at lower cost), so margins grow.</p>",
+"ex": [
+"The service dimension that matters most for a company you know, and why",
+"What you did the last time a product was out of stock",
+"An innovation that shifted the service-cost trade-off"
+]
+},
+{
+"id": "b4",
+"n": "Matching SC & product: the four strategies",
+"t": "four",
+"q": "How should the supply chain be matched to the product? Explain Fisher's functional and innovative products, Lee's stable and unstable processes, and the four resulting supply chain strategies with an example each.",
+"steps": [
+"Fisher (1997): functional vs innovative products :: fisher, 1997",
+"Functional: predictable demand, long life cycle, low margin, few variants :: functional, predictable",
+"Functional → efficient SC: lowest cost, high utilisation, low stock :: efficient",
+"Innovative: unpredictable demand, short life cycle, high margin, many variants :: innovative, unpredictable",
+"Innovative → responsive SC: buffer capacity and stock, short lead times :: responsive, buffer",
+"Fisher figures: life cycle, margin, forecast error, stock-out rate :: forecast error, 3 12 months, 40 100, stock out rate, markdown",
+"Lee (2002): process uncertainty :: lee, 2002",
+"Stable process: mature technology, wide supply base, long contracts :: stable, mature",
+"Unstable process: evolving technology, narrow base, spot contracts :: unstable, evolving, narrow, spot",
+"Lean (functional + stable) :: lean",
+"Sears–Whirlpool: central warehouse, full loads, cross-docking, 4 days :: sears, whirlpool, cross dock",
+"Risk hedging (functional + unstable): back-up suppliers, shared stock :: risk hedging, back up, backup",
+"Nokia vs Ericsson after the Philips fire :: nokia, ericsson, philips",
+"Responsive (innovative + stable): build-to-order, mass customisation :: build to order, mass custom",
+"National Bicycle: 2 million combinations, 2 weeks :: national bicycle, bicycle",
+"Agile (innovative + unstable): responsive downstream + risk hedging upstream :: agile",
+"Xbox: Flextronics in Mexico and Hungary, then Asia :: xbox, flextronics, mexico, hungary"
+],
+"schema": "<table class=\"stbl\"><tr><th></th><th>Functional<br><span class=\"small\">low demand variability</span></th><th>Innovative<br><span class=\"small\">high demand variability</span></th></tr><tr><td>Stable process</td><td><b>LEAN</b><br><span class=\"small\">Sears–Whirlpool · food, basic clothing</span></td><td><b>RESPONSIVE</b><br><span class=\"small\">National Bicycle · designer clothing</span></td></tr><tr><td>Unstable process</td><td><b>RISK HEDGING</b><br><span class=\"small\">Nokia vs Ericsson · agriculture, energy</span></td><td><b>AGILE</b><br><span class=\"small\">Xbox · computers, semiconductors</span></td></tr></table><p class=\"snote\">Fisher (1997): functional → efficient · innovative → responsive. Lee (2002) adds supply: stable vs unstable process.</p>",
+"a": "<div class=\"ah\"><i>1</i>Fisher (1997)</div><p>The product decides the supply chain.</p><ul><li><b>Functional</b>: predictable demand, long life cycle (> 2 years), low margin (5–20%), few variants, forecast error about 10%. Needs an <b>efficient</b> supply chain: lowest cost, high utilisation, low stock.</li><li><b>Innovative</b>: unpredictable demand, short life cycle (3–12 months), high margin (20–60%), many variants, forecast error 40–100%. Needs a <b>responsive</b> supply chain: buffer capacity and stock, short lead times.</li></ul><div class=\"ah\"><i>2</i>Lee (2002)</div><p>Adds the supply side.</p><ul><li><b>Stable process</b>: mature technology, wide and reliable supply base, automation, medium-long term contracts.</li><li><b>Unstable process</b>: evolving technology, narrow supply base, continuous fine-tuning, spot contracts or frequent specification changes.</li></ul><div class=\"ah\"><i>3</i>The four strategies</div><p></p><ul><li><b>Lean</b> (functional + stable): maximum efficiency on total logistics cost, economies of scale, centralised stock, no waste. <i>Sears–Whirlpool</i>: one central warehouse, full loads, cross-docking, appliance installed at home in 4 days.</li><li><b>Risk hedging</b> (functional + unstable): back-up suppliers, shared stocks, real-time information. <i>Philips fire (2000)</i>: Nokia switched to back-up suppliers in 5 days; Ericsson took 3 months and lost 3–4% market share.</li><li><b>Responsive</b> (innovative + stable): build-to-order and mass customisation; time-to-market matters. <i>National Bicycle</i>: 2 million combinations, delivered in two weeks with 99% accuracy.</li><li><b>Agile</b> (innovative + unstable): responsive downstream + risk hedging upstream. <i>Microsoft Xbox</i>: Flextronics in Mexico and Hungary to launch before Christmas, then to Asia once the price war started.</li></ul>",
+"ex": [
+"Ferrero sample exam: place Nutella spread, Nutella B-Ready, Nutella Biscuits and the hazelnut supply in Lee's matrix",
+"A functional product you buy, and its supply chain",
+"An innovative product, and why its supply chain must be responsive",
+"A company that suffered because it had no risk hedging"
+]
+},
+{
+"id": "b5",
+"n": "Mixing strategies & Triple-A",
+"t": "mix",
+"q": "Can a company use more than one supply chain strategy? Explain parallel and series mixes, the Triple-A supply chain and the segmented supply chain.",
+"steps": [
+"One company can mix strategies :: mix",
+"Parallel mix: different SCs for different products :: parallel, different product",
+"Fashion: basic offshored, fashion nearshored, luxury in Italy/France :: offshor, nearshor, luxury, fashion",
+"Series mix: lean / risk hedging upstream, responsive / agile downstream :: series, upstream, downstream",
+"Decoupling point separates the two :: decoupling",
+"Upstream forecast driven, downstream market driven :: forecast driven, market driven, forecast",
+"Starbucks: base mix, customised at the counter :: starbucks",
+"Dell: base components, assemble-to-order :: dell, assemble to order",
+"Paint: base colours tinted at the point of sale :: paint, tint",
+"Triple-A, Lee (2004) :: triple a, 2004, aaa",
+"Agility: respond to short-term changes and disruptions :: agility, short term, disruption",
+"Agility enablers: information flow, partnerships, postponement, buffer stock :: postponement, buffer stock, information flow, partnership",
+"Adaptability: adjust the network to structural shifts :: adaptab, structural",
+"Adaptability enablers: monitor markets, new suppliers, flexible designs :: monitor, flexible product, new supplier, life cycle awareness",
+"Alignment: align the interests of all partners :: alignment, interest",
+"Alignment enablers: information exchange, clear roles, fair sharing :: fair shar, clear roles, responsibilit",
+"Segmented SC: one SC per customer segment (Simchi-Levi, Timmermans 2021) :: segment, simchi, timmermans, 2021"
+],
+"schema": "<div class=\"srow\"><div class=\"sbox br\"><b>Parallel mix</b>different SCs for different products<div class=\"ssub\"><span>basic: offshored</span><span>fashion: nearshored</span><span>luxury: Italy, France</span></div></div><div class=\"sbox br\"><b>Series mix</b>upstream lean / risk hedging · downstream responsive / agile<div class=\"ssub\"><span>decoupling point</span><span>Starbucks · Dell · paint</span></div></div></div><table class=\"stbl\"><tr><th>Triple-A (Lee, 2004)</th><th>Goal</th><th>Enablers</th></tr><tr><td>Agility</td><td>short-term changes, disruptions</td><td>information flow, partnerships, postponement, buffer stock, dependable logistics</td></tr><tr><td>Adaptability</td><td>structural shifts</td><td>monitor markets, new suppliers and logistics, flexible designs, life-cycle awareness</td></tr><tr><td>Alignment</td><td>interests of all partners</td><td>exchange information, clear roles, fair sharing of risks, costs, gains</td></tr></table><p class=\"snote\">Segmented supply chain: one SC per customer segment (Simchi-Levi and Timmermans, 2021).</p>",
+"a": "<div class=\"ah\"><i>1</i>Parallel mix</div><p>Different supply chains for <b>different products</b> of the same company. <i>Fashion</i>: basic items offshored with long lead times, fashion items nearshored, luxury made in Italy and France.</p><div class=\"ah\"><i>2</i>Series mix</div><p><b>lean or risk hedging upstream</b> (forecast driven), <b>responsive or agile downstream</b> (market driven), separated by a <b>decoupling point</b>.</p><ul><li><i>Starbucks</i>: base coffee mix to the store, customised at the counter.</li><li><i>Dell</i>: stock of base components, assemble-to-order online.</li><li><i>Paint</i>: base colours stocked, tinted at the point of sale.</li></ul><div class=\"ah\"><i>3</i>Triple-A <small>Lee, 2004</small></div><p>Three capabilities together.</p><ul><li><b>Agility</b>: respond to short-term changes and disruptions. Information flow, collaborative partnerships, postponement, buffer stock, dependable logistics.</li><li><b>Adaptability</b>: adjust the network to structural shifts. Monitor markets and economies, new suppliers and logistics, flexible product designs, life-cycle awareness.</li><li><b>Alignment</b>: align the interests of all partners. Exchange information and knowledge, clear roles and responsibilities, fair sharing of risks, costs and gains.</li></ul><div class=\"ah\"><i>4</i>Segmented supply chain <small>Simchi-Levi and Timmermans, 2021</small></div><p>One supply chain for each <b>customer segment</b>, designed on its needs.</p>",
+"ex": [
+"A company with a parallel mix (different SCs for different products)",
+"A series mix with a clear decoupling point",
+"A company that showed agility in a disruption",
+"A partnership where alignment failed"
+]
 }
 ];
 // parse steps
@@ -1505,7 +2630,19 @@ const ICON={
  menu:'<svg viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></svg>',
  close:'<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>'};
 const VIEWS={eq:['Questions','q'],theory:['Quiz','quiz'],open:['Definitions','def'],exam:['Exam','exam'],stats:['Stats','stats']};
-const CHAPTERS=[['A','Introduction',true],['B','Strategy',false],['C','Information',false],['D','Global',false],['E','Sustainability',false]];
+const CHAPTERS=[['A','Introduction',true],['B','Strategy',true],['C','Information',false],['D','Global',false],['E','Sustainability',false]];
+const ALL={EQ:EQ.slice(),BANK:BANK.slice(),OPEN:OPEN.slice(),TOPICS:Object.assign({},TOPICS)};
+let CH='all';
+function setCh(c,silent){ CH=c; const keep=k=>c==='all'||ALL.TOPICS[k].startsWith(c+' ·');
+  for(const k in TOPICS) delete TOPICS[k];
+  for(const k in ALL.TOPICS) if(keep(k)) TOPICS[k]= c==='all'?ALL.TOPICS[k]:ALL.TOPICS[k].replace(/^[A-E] · /,'');
+  const f=(arr,src,get)=>{ arr.length=0; src.forEach(x=>{ if(keep(get(x))) arr.push(x); }); };
+  f(EQ,ALL.EQ,e=>e.t); f(BANK,ALL.BANK,b=>b[0]); f(OPEN,ALL.OPEN,o=>o.t);
+  EQ.forEach((e,i)=>e.num=i+1); thSel=new Set(Object.keys(TOPICS)); opTopic='all';
+  try{ localStorage.setItem('scps_ch',c); }catch(e){}
+  document.querySelectorAll('#menu [data-c]').forEach(b=>b.classList.toggle('on',b.dataset.c===c));
+  const ch=CHAPTERS.find(x=>x[0]===c); document.getElementById('chl').textContent= c==='all'?'All chapters · '+CHAPTERS.filter(x=>x[2]).map(x=>x[0]).join(' · '):'Chapter '+c+' · '+ch[1];
+  if(!silent){ if(tab==='exam') stopExam(); render(); } }
 function go(v){ if(v!=='exam') stopExam(); tab=v; render(); }
 function renderNav(){ paintSeg(); main.classList.remove('page'); void main.offsetWidth; main.classList.add('page');
   document.querySelectorAll('#menu [data-v]').forEach(b=>b.classList.toggle('on',b.dataset.v===tab)); }
@@ -1516,9 +2653,10 @@ function buildShell(){
   const seg=document.getElementById('seg'); seg.innerHTML='<i></i>'+Object.entries(VIEWS).map(([k,[l,ic]])=>`<button data-v="${k}">${ICON[ic]}${l}</button>`).join('');
   seg.querySelectorAll('button').forEach(b=>b.onclick=()=>go(b.dataset.v));
   const menu=document.getElementById('menu');
-  menu.innerHTML=`<h6>Chapters</h6><div class="mgrid">${CHAPTERS.map(([c,l,ok],i)=>`<button class="mi${ok?' on':''}${i===0?' wide':''}" ${ok?'':'disabled'}>${ok?'':'<span class="soon">soon</span>'}${ICON.book}${c} · ${l}</button>`).join('')}</div>
+  menu.innerHTML=`<h6>Chapters</h6><div class="mgrid"><button class="mi wide" data-c="all">${ICON.book}All chapters</button>${CHAPTERS.map(([c,l,ok])=>`<button class="mi" ${ok?`data-c="${c}"`:'disabled'}>${ok?'':'<span class="soon">soon</span>'}${ICON.book}${c} · ${l}</button>`).join('')}</div>
    <h6>Practice</h6><div class="mgrid">${Object.entries(VIEWS).map(([k,[l,ic]])=>`<button class="mi" data-v="${k}">${ICON[ic]}${l}</button>`).join('')}<button class="mi" data-r="1">${ICON.reset}Reset stats</button></div>`;
   menu.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{ toggleMenu(false); go(b.dataset.v); });
+  menu.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{ toggleMenu(false); setCh(b.dataset.c); });
   menu.querySelector('[data-r]').onclick=()=>{ toggleMenu(false); go('stats'); setTimeout(()=>{ const r=[...main.querySelectorAll('.btn.ghost')].pop(); if(r) r.scrollIntoView({behavior:'smooth',block:'center'}); },350); };
   document.getElementById('mb').onclick=()=>toggleMenu(!open);
   document.getElementById('veil').onclick=()=>toggleMenu(false);
@@ -1529,8 +2667,10 @@ function toggleMenu(o){ open=o; const m=document.getElementById('menu'), v=docum
   m.classList.toggle('open',o); v.classList.toggle('open',o); document.getElementById('logo').classList.toggle('spin',o);
   b.innerHTML=(o?ICON.close+'Close':ICON.menu+'Menu'); }
 document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&open) toggleMenu(false); });
-for(const k in TOPICS) TOPICS[k]=TOPICS[k].replace(/^[A-E] · /,'');
 buildShell(); toggleMenu(false);
+let _c='all'; try{ _c=localStorage.getItem('scps_ch')||'all'; }catch(e){}
+if(_c!=='all'&&!CHAPTERS.some(x=>x[0]===_c&&x[2])) _c='all';
+setCh(_c,true);
 render();
 
 
